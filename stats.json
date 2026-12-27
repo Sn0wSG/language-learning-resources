@@ -1,19 +1,19 @@
 {
-  "generated": "2026-08-20",
-  "resources": 838,
+  "generated": "2026-12-27",
+  "resources": 839,
   "languageFiles": 33,
   "languages": 32,
   "universalResources": 36,
   "resourcesWithPlatformLinks": 329,
   "platformLinks": 751,
-  "uniquePrimaryDomains": 590,
+  "uniquePrimaryDomains": 591,
   "byPrice": {
-    "free": 468,
+    "free": 469,
     "freemium": 234,
     "paid": 136
   },
   "byType": {
-    "course": 258,
+    "course": 259,
     "website": 217,
     "podcast": 204,
     "youtube": 197,
@@ -21,39 +21,39 @@
     "book": 92,
     "tool": 92,
     "dictionary": 89,
-    "app": 81,
+    "app": 82,
     "community": 40,
     "tutoring": 37
   },
   "byLevel": {
     "intermediate": 731,
-    "beginner": 594,
+    "beginner": 595,
     "advanced": 464
   },
   "bySkill": {
-    "vocabulary": 624,
-    "listening": 531,
+    "vocabulary": 625,
+    "listening": 532,
     "grammar": 370,
-    "reading": 360,
+    "reading": 361,
     "speaking": 186,
     "writing": 170,
     "immersion": 155,
     "pronunciation": 123
   },
   "byMethod": {
-    "structured-course": 225,
+    "structured-course": 226,
     "comprehensible-input": 182,
     "grammar-reference": 114,
     "authentic-media": 92,
     "conversation-practice": 42,
     "graded-reading": 40,
     "pronunciation-training": 31,
-    "flashcards": 19,
+    "flashcards": 20,
     "audio-method": 18,
     "gamified": 6
   },
   "byPopularity": {
-    "1": 24,
+    "1": 25,
     "2": 349,
     "3": 307,
     "4": 145,
@@ -86,8 +86,14 @@
     "r2u.org.ua": 1,
     "r/Vietnamese": 1
   },
-  "distinctTags": 344,
+  "distinctTags": 345,
   "perLanguage": {
+    "chinese": {
+      "resources": 36,
+      "free": 17,
+      "withPlatformLinks": 17,
+      "platformLinks": 40
+    },
     "universal": {
       "resources": 36,
       "free": 8,
@@ -99,12 +105,6 @@
       "free": 18,
       "withPlatformLinks": 9,
       "platformLinks": 21
-    },
-    "chinese": {
-      "resources": 35,
-      "free": 16,
-      "withPlatformLinks": 17,
-      "platformLinks": 40
     },
     "japanese": {
       "resources": 35,

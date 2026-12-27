@@ -213,6 +213,38 @@
     ]
   },
   {
+    "id": "zigrove",
+    "name": "Zigrove",
+    "url": "https://zigrove.com/",
+    "types": [
+      "app",
+      "course"
+    ],
+    "languages": [
+      "chinese"
+    ],
+    "levels": [
+      "beginner"
+    ],
+    "skills": [
+      "reading",
+      "vocabulary",
+      "listening"
+    ],
+    "price": "free",
+    "pitch": "Browser lessons that ask you to recall Mandarin readings by typing numbered pinyin.",
+    "notes": "English-speaking beginners hear a greeting, match simplified characters to meanings and type the readings from memory (for example, ni3 for 你). The recap shows whether a mistake was in the syllable or the tone, and lets you replay the audio. This checks typed answers, so you still need another way to get feedback on your spoken tones. You can finish one five-character lesson as a guest; continuing requires a free account and email verification.",
+    "tags": [
+      "simplified-chinese",
+      "pinyin"
+    ],
+    "popularity": 1,
+    "methods": [
+      "structured-course",
+      "flashcards"
+    ]
+  },
+  {
     "id": "dong-chinese",
     "name": "Dong Chinese",
     "url": "https://www.dong-chinese.com/",
